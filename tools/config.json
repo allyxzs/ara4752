@@ -1,0 +1,33 @@
+{
+ "n": 4752,
+ "name": "Puppet Theatre Chronicler",
+ "function": "puppet theatre chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#118ab2",
+ "layout": "spotlight",
+ "port": 47520,
+ "defaults": [
+  44.0,
+  11.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  33.0,
+  5.5,
+  29.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (puppets and scenes)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 14 v34 M60 14 v26 M90 14 v34\" stroke=\"#118ab2\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"58\" r=\"11\" fill=\"#118ab2\"/><circle cx=\"60\" cy=\"52\" r=\"11\" fill=\"#118ab2\"/><circle cx=\"90\" cy=\"58\" r=\"11\" fill=\"#118ab2\"/><path d=\"M20 96 h80\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
