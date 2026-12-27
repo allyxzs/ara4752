@@ -1,0 +1,10 @@
+name: ara4752
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Puppet Theatre Chronicler — puppet theatre chronicler with timeline, milestones, notes and retrospective (ARA 4752, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4752:
+    main: src/main.cr
